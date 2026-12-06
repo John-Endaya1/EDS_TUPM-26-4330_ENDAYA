@@ -1,0 +1,17 @@
+Step,Count
+Rows read from file(s),1222670
+Timestamps that could not be parsed,0
+Rows outside the approved period (removed),399147
+Rows inside the period,823523
+Energy values not numeric (counted),0
+Households before filter,49
+Households after tariff filter,49
+Households with enough data,44
+Households selected,44
+Rows before cleaning,768207
+Missing/non-numeric rows removed,0
+Duplicate rows removed,0
+Negative-value rows removed,0
+Readings expected per complete day,48
+Partial-day rows removed,3663
+FINAL cleaned rows,764544

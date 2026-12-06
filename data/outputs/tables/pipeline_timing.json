@@ -1,0 +1,12 @@
+{
+  "load_and_standardize_s": 5.710041900048964,
+  "filter_s": 0.5300926000345498,
+  "clean_s": 2.7767898000311106,
+  "statistics_s": 0.7937913000350818,
+  "animation1_s": 3.4834324000403285,
+  "animation2_s": 20.121862199972384,
+  "export_s": 7.242374600027688,
+  "total_pipeline_s": 49.90967180009466,
+  "final_rows": 764544,
+  "households": 44
+}

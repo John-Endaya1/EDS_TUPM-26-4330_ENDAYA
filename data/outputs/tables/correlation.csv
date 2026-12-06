@@ -1,0 +1,2 @@
+variable_x,variable_y,n_household_days,pearson_r,spearman_rho
+daily_kwh (kWh/day),"evening_kw (kW, 17:00-20:00)",15928,0.9019929461394157,0.8482597110557544
