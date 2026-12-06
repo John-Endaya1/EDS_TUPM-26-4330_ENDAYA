@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Meter Load Forecasting</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #eaf0f6;
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        .container {
+            background: white;
+            max-width: 650px;
+            margin: auto;
+            padding: 40px;
+            border-radius: 15px;
+        }
+
+        h1 { color: #17365d; }
+
+        a {
+            display: inline-block;
+            background: #17365d;
+            color: white;
+            padding: 12px 25px;
+            margin: 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Smart Meter Load Forecasting</h1>
+
+        <h3>GRD-01 | Smart Grid and Power Telemetry</h3>
+
+        <p>
+            Analyze smart meter energy consumption
+            and understand electricity demand patterns.
+        </p>
+
+        <a href="{{ url_for('login') }}">Login</a>
+        <a href="{{ url_for('register') }}">Register</a>
+    </div>
+</body>
+</html>
